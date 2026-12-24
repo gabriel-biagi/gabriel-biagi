@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=200&section=header&text=Gabriel%20Biagi&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvedor%20Backend%20%7C%20C%23%20%7C%20.NET&descAlignY=58&descSize=18" />
 
@@ -48,6 +48,8 @@ Sou estudante de Análise e Desenvolvimento de Sistemas, com foco no desenvolvim
 <img height="165" src="https://github-stats-extended.vercel.app/api?username=gabriel-biagi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Estatísticas do GitHub"/>
 
 <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gabriel-biagi&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas"/>
+
+<img height="165" src="https://streak-stats.demolab.com/?user=gabriel-biagi&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Total de contribuições, sequência atual e maior sequência no GitHub"/>
 
 </div>
 
