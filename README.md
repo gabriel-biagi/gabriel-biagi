@@ -1,25 +1,24 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=200&section=header&text=Gabriel%20Biagi&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvedor%20Backend%20%7C%20C%23%20%7C%20.NET&descAlignY=58&descSize=18" />
-
-# Desenvolvedor Backend .NET
-
-**C# • ASP.NET Core • .NET • REST APIs • Entity Framework Core**
-
-Estudante de Análise e Desenvolvimento de Sistemas na Unigran, focado no desenvolvimento backend com .NET, arquitetura de software e boas práticas de engenharia.
-
-[![GitHub](https://img.shields.io/badge/GitHub-gabriel--biagi-181717?style=for-the-badge&logo=github)](https://github.com/gabriel-biagi)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gabriel-biagi)
+<picture>
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/gabriel-biagi/gabriel-biagi/main/assets/topo-celular.svg">
+<img width="100%" src="./assets/topo.svg" alt="Gabriel Biagi, desenvolvedor backend com C# e .NET"/>
+</picture>
 
 </div>
 
----
+<div align="center">
 
-## Sobre mim
+<a href="https://www.linkedin.com/in/gabriel-biagi"><img width="200" src="./assets/botao-linkedin.svg" alt="LinkedIn"/></a>
+<a href="https://github.com/gabriel-biagi"><img width="200" src="./assets/botao-github.svg" alt="GitHub"/></a>
 
-Sou estudante de Análise e Desenvolvimento de Sistemas, com foco no desenvolvimento backend utilizando C# e .NET. Desenvolvo projetos que envolvem APIs REST, persistência de dados, autenticação e arquitetura em camadas. Tenho direcionado meus estudos para boas práticas de desenvolvimento e princípios de arquitetura de software.
+</div>
 
-## Tech Stack
+<h3><img width="250" src="./assets/titulo-sobre.svg" alt="Sobre mim"/></h3>
+
+Sou estudante de Análise e Desenvolvimento de Sistemas na Unigran, com foco no desenvolvimento backend utilizando C# e .NET. Desenvolvo projetos que envolvem APIs REST, persistência de dados, autenticação e arquitetura em camadas. Tenho direcionado meus estudos para boas práticas de desenvolvimento e princípios de arquitetura de software.
+
+<h3><img width="250" src="./assets/titulo-stack.svg" alt="Tech Stack"/></h3>
 
 <div align="center">
 
@@ -35,13 +34,24 @@ Sou estudante de Análise e Desenvolvimento de Sistemas, com foco no desenvolvim
 
 <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS e JavaScript"/>
 
+<br/><br/>
+
 </div>
 
 **Também trabalho com:** Entity Framework Core, ASP.NET Identity, JWT, AutoMapper, Swagger/OpenAPI, APIs externas e integração com modelos de IA.
 
----
+<h3><img width="250" src="./assets/titulo-projetos.svg" alt="Projetos"/></h3>
 
-## GitHub Stats
+<div align="center">
+
+<a href="https://github.com/gabriel-biagi/comandaAPI"><img width="410" align="top" src="./assets/projeto-comanda.svg" alt="ComandaAPI: Usa IA para transformar mensagens de pedidos em comandas impressas. .NET 8, JWT, SQLite, Groq. MVP validado em ambiente real."/></a>
+<a href="https://github.com/gabriel-biagi/InventorySystem.Api"><img width="410" align="top" src="./assets/projeto-inventory-api.svg" alt="InventorySystem.Api: Gestão de estoque em camadas, com refresh token e testes unitários. .NET 8, EF Core, MySQL, JWT. API REST."/></a>
+<a href="https://github.com/gabriel-biagi/BarberWeb"><img width="410" align="top" src="./assets/projeto-barberweb.svg" alt="BarberWeb: Profissionais, clientes e catálogo de serviços de uma barbearia. .NET 8, EF Core, MySQL, xUnit. API REST em desenvolvimento."/></a>
+<a href="https://github.com/gabriel-biagi/InventorySystemConsole"><img width="410" align="top" src="./assets/projeto-inventory-console.svg" alt="InventorySystemConsole: Controle de estoque com acesso por cargo e dados salvos em JSON. C#, POO, JSON. Aplicação de console."/></a>
+
+</div>
+
+<h3><img width="250" src="./assets/titulo-stats.svg" alt="GitHub Stats"/></h3>
 
 <div align="center">
 
@@ -53,22 +63,19 @@ Sou estudante de Análise e Desenvolvimento de Sistemas, com foco no desenvolvim
 
 </div>
 
----
-
-## Contato
+<h3><img width="250" src="./assets/titulo-contato.svg" alt="Contato"/></h3>
 
 Estou aberto a oportunidades de estágio e posições júnior na área de desenvolvimento backend com .NET.
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gabriel%20Biagi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-biagi)
-
-[![GitHub](https://img.shields.io/badge/GitHub-gabriel--biagi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabriel-biagi)
+<a href="https://www.linkedin.com/in/gabriel-biagi"><img width="200" src="./assets/botao-linkedin.svg" alt="LinkedIn"/></a>
+<a href="https://github.com/gabriel-biagi"><img width="200" src="./assets/botao-github.svg" alt="GitHub"/></a>
 
 </div>
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1D4ED8,100:0F172A&height=100&section=footer" />
+<img width="100%" src="./assets/rodape.svg" alt=""/>
 
 </div>

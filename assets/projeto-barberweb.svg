@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 176" width="410" height="176" role="img" aria-label="BarberWeb">
+<title>BarberWeb</title>
+<style>text{font-family:'Segoe UI','Frutiger','Myriad Pro','Helvetica Neue',Roboto,'Noto Sans',Arial,sans-serif}</style>
+<defs><radialGradient id="bCorpo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff" stop-opacity="0.03"/><stop offset="0.62" stop-color="#9fdcff" stop-opacity="0.12"/><stop offset="0.86" stop-color="#d8f3ff" stop-opacity="0.38"/><stop offset="0.97" stop-color="#fff" stop-opacity="0.85"/><stop offset="1" stop-color="#fff" stop-opacity="0.35"/></radialGradient><radialGradient id="bFundo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff" stop-opacity="0.75"/><stop offset="0.5" stop-color="#8fe0ff" stop-opacity="0.3"/><stop offset="1" stop-color="#8fe0ff" stop-opacity="0"/></radialGradient><linearGradient id="bBrilho" x1="0" y1="0" x2="0" y2="1" ><stop offset="0" stop-color="#fff" stop-opacity="0.95"/><stop offset="1" stop-color="#fff" stop-opacity="0.05"/></linearGradient><linearGradient id="cd" x1="0" y1="0" x2="0" y2="1" ><stop offset="0" stop-color="#0a4cb8" stop-opacity="1"/><stop offset="0.6" stop-color="#0f69d6" stop-opacity="1"/><stop offset="1" stop-color="#2f9df0" stop-opacity="1"/></linearGradient><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1" ><stop offset="0" stop-color="#fff" stop-opacity="0.5"/><stop offset="1" stop-color="#fff" stop-opacity="0.06"/></linearGradient><radialGradient id="cl" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#c9f3ff" stop-opacity="0.7"/><stop offset="1" stop-color="#7fdcff" stop-opacity="0"/></radialGradient><filter id="sb" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#02307c" flood-opacity="0.4"/></filter><filter id="tx" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#02307c" flood-opacity="0.65"/></filter><clipPath id="q"><rect x="5" y="4" width="400" height="162" rx="18"/></clipPath></defs>
+<g filter="url(#sb)"><rect x="5" y="4" width="400" height="162" rx="18" fill="url(#cd)"/></g>
+<g clip-path="url(#q)"><ellipse cx="330" cy="176" rx="180" ry="52" fill="url(#cl)"/><path d="M5 4h400v34Q210 74 5 52z" fill="url(#cg)"/><g transform="translate(378 30)" opacity="0.6"><g>
+<circle r="22" fill="url(#bCorpo)"/>
+<ellipse cy="13.64" rx="13.64" ry="6.6" fill="url(#bFundo)"/>
+
+<ellipse cx="-1.76" cy="-11.440000000000001" rx="13.64" ry="7.92" fill="url(#bBrilho)"/>
+<ellipse cx="11" cy="11" rx="2.2" ry="1.3199999999999998" transform="rotate(-45 11 11)" fill="#fff" opacity=".9"/>
+</g></g><g transform="translate(346 20)" opacity="0.6"><g>
+<circle r="8" fill="url(#bCorpo)"/>
+<ellipse cy="4.96" rx="4.96" ry="2.4" fill="url(#bFundo)"/>
+
+<ellipse cx="-0.64" cy="-4.16" rx="4.96" ry="2.88" fill="url(#bBrilho)"/>
+
+</g></g><g transform="translate(392 64)" opacity="0.6"><g>
+<circle r="7" fill="url(#bCorpo)"/>
+<ellipse cy="4.34" rx="4.34" ry="2.1" fill="url(#bFundo)"/>
+
+<ellipse cx="-0.56" cy="-3.64" rx="4.34" ry="2.52" fill="url(#bBrilho)"/>
+
+</g></g></g>
+<rect x="6" y="5" width="398" height="160" rx="17" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.500"/>
+<g transform="translate(52 58)"><g>
+<circle r="33" fill="#0c5fd4"/><circle r="33" fill="url(#bCorpo)"/>
+<ellipse cy="20.46" rx="20.46" ry="9.9" fill="url(#bFundo)"/>
+
+<ellipse cx="-2.64" cy="-17.16" rx="20.46" ry="11.879999999999999" fill="url(#bBrilho)"/>
+<ellipse cx="16.5" cy="16.5" rx="3.3000000000000003" ry="1.98" transform="rotate(-45 16.5 16.5)" fill="#fff" opacity=".9"/>
+</g></g><g transform="translate(35 41) scale(1.4166666666666667)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6.500" r="3"/><circle cx="6" cy="17.500" r="3"/><path d="M8.600 8.100 21 16.500M8.600 15.900 21 7.500"/></g>
+<text x="98" y="40" font-size="20" font-weight="600" fill="#fff" text-anchor="start" filter="url(#tx)">BarberWeb</text><text x="98" y="60" font-size="13" font-weight="600" fill="#cdf0ff" text-anchor="start" filter="url(#tx)">API REST em desenvolvimento</text><text x="98" y="86" font-size="14.5" font-weight="400" fill="#fff" text-anchor="start" filter="url(#tx)">Profissionais, clientes e catálogo de</text><text x="98" y="106" font-size="14.5" font-weight="400" fill="#fff" text-anchor="start" filter="url(#tx)">serviços de uma barbearia.</text><rect x="98" y="125" width="64.4" height="24" rx="12" fill="#063a94" fill-opacity=".72" stroke="#bfe9ff" stroke-opacity=".75"/><text x="130.2" y="141.5" font-size="12.5" font-weight="600" fill="#fff" text-anchor="middle">.NET 8</text><rect x="168.4" y="125" width="71.80000000000001" height="24" rx="12" fill="#063a94" fill-opacity=".72" stroke="#bfe9ff" stroke-opacity=".75"/><text x="204.3" y="141.5" font-size="12.5" font-weight="600" fill="#fff" text-anchor="middle">EF Core</text><rect x="246.20000000000002" y="125" width="57" height="24" rx="12" fill="#063a94" fill-opacity=".72" stroke="#bfe9ff" stroke-opacity=".75"/><text x="274.70000000000005" y="141.5" font-size="12.5" font-weight="600" fill="#fff" text-anchor="middle">MySQL</text><rect x="309.20000000000005" y="125" width="57" height="24" rx="12" fill="#063a94" fill-opacity=".72" stroke="#bfe9ff" stroke-opacity=".75"/><text x="337.70000000000005" y="141.5" font-size="12.5" font-weight="600" fill="#fff" text-anchor="middle">xUnit</text>
+</svg>
