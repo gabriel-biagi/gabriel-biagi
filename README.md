@@ -22,17 +22,10 @@ Sou estudante de Análise e Desenvolvimento de Sistemas na Unigran, com foco no 
 
 <div align="center">
 
-### Backend & Frameworks
-
-<img src="https://skillicons.dev/icons?i=cs,dotnet" alt="C# e .NET"/>
-
-### Banco de dados & Ferramentas
-
-<img src="https://skillicons.dev/icons?i=mysql,git,github,visualstudio,postman,rider" alt="MySQL, Git, GitHub, Visual Studio, Postman e Rider"/>
-
-### Frontend & Integrações
-
-<img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS e JavaScript"/>
+<picture>
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/gabriel-biagi/gabriel-biagi/main/assets/stack-celular.svg">
+<img width="100%" src="./assets/stack.svg" alt="Backend e frameworks: C#, .NET e ASP.NET Core. Banco de dados e ferramentas: MySQL, Entity Framework Core, Git, GitHub, Visual Studio, Postman e Rider. Frontend e integrações: HTML, CSS e JavaScript."/>
+</picture>
 
 <br/><br/>
 
