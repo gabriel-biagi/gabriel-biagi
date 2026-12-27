@@ -37,9 +37,9 @@ Sou estudante de Análise e Desenvolvimento de Sistemas na Unigran, com foco no 
 
 <div align="center">
 
-<a href="https://github.com/gabriel-biagi/comandaAPI"><img width="410" align="top" src="./assets/projeto-comanda.svg" alt="ComandaAPI: Usa IA para transformar mensagens de pedidos em comandas impressas. .NET 8, JWT, SQLite, Groq. MVP validado em ambiente real."/></a>
+<a href="https://github.com/gabriel-biagi/comandaAPI"><img width="410" align="top" src="./assets/projeto-comanda.svg" alt="ComandaAPI: Usa IA para transformar mensagens de pedidos em comandas impressas. .NET 10, JWT, SQLite, Groq. MVP funcional, validado em ambiente real."/></a>
 <a href="https://github.com/gabriel-biagi/InventorySystem.Api"><img width="410" align="top" src="./assets/projeto-inventory-api.svg" alt="InventorySystem.Api: Gestão de estoque em camadas, com refresh token e testes unitários. .NET 8, EF Core, MySQL, JWT. API REST."/></a>
-<a href="https://github.com/gabriel-biagi/BarberWeb"><img width="410" align="top" src="./assets/projeto-barberweb.svg" alt="BarberWeb: Profissionais, clientes e catálogo de serviços de uma barbearia. .NET 8, EF Core, MySQL, xUnit. API REST em desenvolvimento."/></a>
+<a href="https://github.com/gabriel-biagi/BarberWeb"><img width="410" align="top" src="./assets/projeto-barberweb.svg" alt="BarberWeb: Agenda horários de uma barbearia sem conflito entre agendamentos. .NET 8, EF Core, MySQL, xUnit. API REST em desenvolvimento."/></a>
 <a href="https://github.com/gabriel-biagi/InventorySystemConsole"><img width="410" align="top" src="./assets/projeto-inventory-console.svg" alt="InventorySystemConsole: Controle de estoque com acesso por cargo e dados salvos em JSON. C#, POO, JSON. Aplicação de console."/></a>
 
 </div>
