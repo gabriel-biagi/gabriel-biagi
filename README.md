@@ -33,17 +33,6 @@ Sou estudante de Análise e Desenvolvimento de Sistemas na Unigran, com foco no 
 
 **Também trabalho com:** Entity Framework Core, ASP.NET Identity, JWT, AutoMapper, Swagger/OpenAPI, APIs externas e integração com modelos de IA.
 
-<h3><img width="250" src="./assets/titulo-projetos.svg" alt="Projetos"/></h3>
-
-<div align="center">
-
-<a href="https://github.com/gabriel-biagi/comandaAPI"><img width="410" align="top" src="./assets/projeto-comanda.svg" alt="ComandaAPI: Usa IA para transformar mensagens de pedidos em comandas impressas. .NET 10, JWT, SQLite, Groq. MVP funcional, validado em ambiente real."/></a>
-<a href="https://github.com/gabriel-biagi/InventorySystem.Api"><img width="410" align="top" src="./assets/projeto-inventory-api.svg" alt="InventorySystem.Api: Gestão de estoque em camadas, com refresh token e testes unitários. .NET 8, EF Core, MySQL, JWT. API REST."/></a>
-<a href="https://github.com/gabriel-biagi/BarberWeb"><img width="410" align="top" src="./assets/projeto-barberweb.svg" alt="BarberWeb: Agenda horários de uma barbearia sem conflito entre agendamentos. .NET 8, EF Core, MySQL, xUnit. API REST em desenvolvimento."/></a>
-<a href="https://github.com/gabriel-biagi/InventorySystemConsole"><img width="410" align="top" src="./assets/projeto-inventory-console.svg" alt="InventorySystemConsole: Controle de estoque com acesso por cargo e dados salvos em JSON. C#, POO, JSON. Aplicação de console."/></a>
-
-</div>
-
 <h3><img width="250" src="./assets/titulo-stats.svg" alt="GitHub Stats"/></h3>
 
 <div align="center">
